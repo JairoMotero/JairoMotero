@@ -9,6 +9,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-JairoMotero-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero)
 
+[![Visitas](https://komarev.com/ghpvc/?username=JairoMotero&label=Visitas+al+perfil&color=155E63&style=for-the-badge)](https://github.com/antonkomarev/github-profile-views-counter)
+
 </div>
 
 ---
@@ -127,13 +129,29 @@ El proyecto consistió en desplegar una nube privada mediante Nextcloud sobre un
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JairoMotero&show_icons=true&theme=github_dark&hide_border=true&title_color=2CBCC3&icon_color=2CBCC3" alt="Estadísticas de GitHub"/>
+Consulta mi evolución, participación y actividad dentro de GitHub.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JairoMotero&layout=compact&theme=github_dark&hide_border=true&title_color=2CBCC3" alt="Lenguajes más utilizados"/>
+<a href="https://github.com/JairoMotero#js-contribution-activity">
+<img width="85%" src="https://streak-stats.demolab.com?user=JairoMotero&theme=github-dark-blue&hide_border=true&ring=2CBCC3&fire=2CBCC3&currStreakLabel=2CBCC3&locale=es" alt="Estadísticas de contribuciones"/>
+</a>
 
-<br>
+</div>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=JairoMotero&theme=github-dark-blue&hide_border=true&ring=2CBCC3&fire=2CBCC3&currStreakLabel=2CBCC3" alt="Contribuciones de GitHub"/>
+### ¿Qué representan estas estadísticas?
+
+| Estadística | Descripción |
+|-------------|-------------|
+| Contribuciones totales | Actividad registrada en GitHub. |
+| Racha actual | Número de días consecutivos realizando contribuciones. |
+| Racha más larga | Mayor número de días consecutivos con actividad. |
+
+<div align="center">
+
+[![Contribuciones](https://img.shields.io/badge/Contribuciones-Ver_actividad-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero#js-contribution-activity)
+
+[![Lenguajes](https://img.shields.io/badge/Lenguajes-Explorar_repositorios-343434?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero?tab=repositories)
+
+[![Estadísticas](https://img.shields.io/badge/Estad%C3%ADsticas-M%C3%A1s_informaci%C3%B3n-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
 </div>
 
@@ -141,9 +159,47 @@ El proyecto consistió en desplegar una nube privada mediante Nextcloud sobre un
 
 ## 📈 Actividad en GitHub
 
+En este apartado puedes consultar mis contribuciones, repositorios, proyectos y evolución dentro de la plataforma.
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JairoMotero&bg_color=0d1117&color=2CBCC3&line=2CBCC3&point=ffffff&area=true&hide_border=true" width="100%" alt="Gráfico de actividad"/>
+[![Actividad](https://img.shields.io/badge/Actividad-Ver_historial-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero#js-contribution-activity)
+
+[![Repositorios](https://img.shields.io/badge/Repositorios-Ver_repositorios-343434?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero?tab=repositories)
+
+[![Estrellas](https://img.shields.io/badge/Estrellas-Ver_favoritos-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero?tab=stars)
+
+</div>
+
+---
+
+## 👁️ Visitas al perfil
+
+<div align="center">
+
+### Contador de visitas
+
+<a href="https://github.com/antonkomarev/github-profile-views-counter">
+<img src="https://komarev.com/ghpvc/?username=JairoMotero&label=VISITAS+AL+PERFIL&color=155E63&style=for-the-badge" alt="Contador de visitas al perfil"/>
+</a>
+
+</div>
+
+### ¿Para qué sirve este contador?
+
+Este contador permite conocer el número de cargas registradas de la insignia de visitas de mi perfil de GitHub.
+
+- Permite observar el alcance aproximado del perfil.
+- Se actualiza automáticamente mediante un servicio externo.
+- No identifica a las personas que visitan el perfil.
+- No representa necesariamente visitantes únicos.
+- Permite conocer la evolución del contador a lo largo del tiempo.
+
+<div align="center">
+
+[![Informacion](https://img.shields.io/badge/Contador-%C2%BFC%C3%B3mo_funciona%3F-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/antonkomarev/github-profile-views-counter)
+
+[![Servicio](https://img.shields.io/badge/Servicio-Ver_contador-343434?style=for-the-badge&logo=github&logoColor=white)](https://komarev.com/ghpvc/?username=JairoMotero&label=Visitas+al+perfil&color=155E63&style=for-the-badge)
 
 </div>
 
@@ -159,9 +215,7 @@ Explora mis repositorios, proyectos y contribuciones.
 
 [![Repositorios](https://img.shields.io/badge/Repositorios-Ver_proyectos-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero?tab=repositories)
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=JairoMotero&label=Visitas+al+perfil&color=155E63&style=flat-square" alt="Visitas al perfil"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Tecnolog%C3%ADas-343434?style=for-the-badge&logo=githubpages&logoColor=white)](https://jairomotero.github.io/JairoMotero/)
 
 <br><br>
 
@@ -170,5 +224,8 @@ Explora mis repositorios, proyectos y contribuciones.
 *IT Infrastructure & Systems*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=120&section=footer" width="100%"/>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=120&section=footer" width="100%"/>

@@ -139,7 +139,6 @@ El proyecto consistió en desplegar una nube privada mediante Nextcloud sobre un
 <div align="center">
 
 <a href="https://github.com/JairoMotero?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-Ver_proyectos-155E63?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/></a>
-<a href="https://github.com/JairoMotero#js-contribution-activity"><img src="https://img.shields.io/badge/Actividad-Contribuciones-343434?style=for-the-badge&logo=github&logoColor=white" alt="Actividad"/></a>
 <a href="https://jairomotero.github.io/JairoMotero/"><img src="https://img.shields.io/badge/Portfolio-Tecnolog%C3%ADas-155E63?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 
 <br><br>

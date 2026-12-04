@@ -3,13 +3,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=220&section=header&text=Jairo%20Motero%20Garc%C3%ADa&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=2CBCC3&center=true&vCenter=true&width=700&lines=T%C3%A9cnico+en+Sistemas+Inform%C3%A1ticos;Estudiante+de+ASIR;Administraci%C3%B3n+de+Infraestructuras+IT;Redes+y+Virtualizaci%C3%B3n" alt="Técnico en Sistemas Informáticos"/>
+### Técnico en Sistemas y Administración de Infraestructuras IT
 
-<br>
+**Sistemas | Redes | Virtualización | Infraestructura IT**
 
 [![GitHub](https://img.shields.io/badge/GitHub-JairoMotero-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero)
-[![Ubicación](https://img.shields.io/badge/Ubicaci%C3%B3n-Huelva%2C%20Espa%C3%B1a-155E63?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Huelva%2C%20Espana)
-[![Gmail](https://img.shields.io/badge/Gmail-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=jairomg2008@gmail.com&su=Contacto%20profesional%20desde%20GitHub)
 
 </div>
 
@@ -25,7 +23,7 @@ Estoy interesado en seguir desarrollándome profesionalmente en la administraci�
 - 🖥️ Técnico en Sistemas Microinformáticos y Redes.
 - 🌐 Interesado en infraestructuras IT y redes.
 - ⚙️ Experiencia con Proxmox y Nextcloud.
-- 📍 Huelva, España.
+- 📚 Aprendizaje continuo y desarrollo profesional.
 
 ---
 
@@ -38,6 +36,7 @@ Pulsa sobre cualquier tecnología para descubrir más información sobre su func
 <a href="https://jairomotero.github.io/JairoMotero/?tech=windows">
 <img src="https://skillicons.dev/icons?i=windows" width="50" alt="Windows"/>
 </a>
+
 <a href="https://jairomotero.github.io/JairoMotero/?tech=linux">
 <img src="https://skillicons.dev/icons?i=linux" width="50" alt="Linux"/>
 </a>
@@ -62,7 +61,7 @@ Pulsa sobre cualquier tecnología para descubrir más información sobre su func
 
 ### Técnico de soporte informático en prácticas | Infosur
 
-**Febrero 2025 - Mayo 2025 · Huelva**
+**Febrero 2025 - Mayo 2025**
 
 - Soporte y mantenimiento de sistemas IT.
 - Diagnóstico y reparación de equipos informáticos.
@@ -77,7 +76,7 @@ Pulsa sobre cualquier tecnología para descubrir más información sobre su func
 
 ### Administración de Sistemas Informáticos en Red (ASIR)
 
-**IES La Marisma | 2026 - 2028**
+**2026 - 2028**
 
 Actualmente cursando el ciclo formativo de grado superior, orientado a:
 
@@ -90,7 +89,7 @@ Actualmente cursando el ciclo formativo de grado superior, orientado a:
 
 ### Sistemas Microinformáticos y Redes (SMR)
 
-**IES La Marisma | 2024 - 2026**
+**2024 - 2026**
 
 Formación en montaje y mantenimiento de equipos, sistemas operativos, redes locales, soporte técnico y resolución de incidencias de hardware y software.
 
@@ -98,7 +97,7 @@ Realización de 500 horas de formación práctica en empresa.
 
 ### Educación Secundaria Obligatoria (ESO)
 
-**Diocesano | 2020 - 2024**
+**2020 - 2024**
 
 ---
 
@@ -150,51 +149,26 @@ El proyecto consistió en desplegar una nube privada mediante Nextcloud sobre un
 
 ---
 
-## 📍 Ubicación
+## 🔗 Perfil y proyectos
 
 <div align="center">
 
-**Huelva, Andalucía, España**
+Explora mis repositorios, proyectos y contribuciones.
 
-<a href="https://www.google.com/maps/search/?api=1&query=Huelva%2C%20Espana">
-<img src="https://img.shields.io/badge/Google_Maps-Ver_ubicaci%C3%B3n-155E63?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ver Huelva en Google Maps"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Mi_perfil-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero)
 
-</div>
-
----
-
-## 📫 Contacto
-
-<div align="center">
-
-¿Quieres contactar conmigo por motivos profesionales, proyectos o colaboraciones?
+[![Repositorios](https://img.shields.io/badge/Repositorios-Ver_proyectos-155E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JairoMotero?tab=repositories)
 
 <br>
 
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jairomg2008@gmail.com&amp;su=Contacto%20profesional%20desde%20GitHub">
-<img src="https://img.shields.io/badge/Gmail-Enviar_correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar correo"/>
-</a>
-
-<a href="https://github.com/JairoMotero">
-<img src="https://img.shields.io/badge/GitHub-JairoMotero-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Huelva%2C%20Espana">
-<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Huelva-155E63?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/>
-</a>
-
-<br><br>
-
-**jairomg2008@gmail.com**
-
-<br><br>
-
 <img src="https://komarev.com/ghpvc/?username=JairoMotero&label=Visitas+al+perfil&color=155E63&style=flat-square" alt="Visitas al perfil"/>
 
+<br><br>
+
+**Jairo Motero García**
+
+*IT Infrastructure & Systems*
+
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=120&section=footer" width="100%"/>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=120&section=footer" width="100%"/>

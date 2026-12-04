@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=155E63&height=220&section=header&text=Jairo%20Motero%20García&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=2CBCC3&center=true&vCenter=true&width=700&lines=Técnico+en+Sistemas+Informáticos;Estudiante+de+ASIR;Administración+de+Infraestructuras+IT;Redes+y+Virtualización" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=2CBCC3&center=true&vCenter=true&width=700&lines=Técnico+en+Sistemas+Informáticos;Estudiante+de+ASIR;Administración+de+Infraestructuras+IT;Redes+y+Virtualización"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-JairoMotero-181717?style=for-the-badge&logo=github)](https://github.com/JairoMotero)
 ![Location](https://img.shields.io/badge/Ubicación-Huelva%2C%20España-155E63?style=for-the-badge)
@@ -28,25 +28,26 @@ Estoy interesado en seguir desarrollándome profesionalmente en la administraci�
 
 ## 🛠️ Tecnologías y herramientas
 
+Pulsa sobre cualquier tecnología para descubrir más información.
+
 ### Sistemas operativos
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=windows,linux" />
-</p>
+<a href="https://jairomotero.github.io/JairoMotero/?tech=windows"><img src="https://skillicons.dev/icons?i=windows" width="50"/></a>
+<a href="https://jairomotero.github.io/JairoMotero/?tech=linux"><img src="https://skillicons.dev/icons?i=linux" width="50"/></a>
 
 ### Virtualización e infraestructura
 
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
+[![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)](https://jairomotero.github.io/JairoMotero/?tech=proxmox)
+[![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)](https://jairomotero.github.io/JairoMotero/?tech=nextcloud)
 
 ### Áreas de conocimiento
 
-![Redes](https://img.shields.io/badge/Redes_Informáticas-155E63?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/Hardware-343434?style=for-the-badge)
-![Servidores](https://img.shields.io/badge/Servidores-155E63?style=for-the-badge)
-![Soporte IT](https://img.shields.io/badge/Soporte_IT-343434?style=for-the-badge)
-![Virtualización](https://img.shields.io/badge/Virtualización-155E63?style=for-the-badge)
-![Software](https://img.shields.io/badge/Software-343434?style=for-the-badge)
+[![Redes](https://img.shields.io/badge/Redes_Informáticas-155E63?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=redes)
+[![Hardware](https://img.shields.io/badge/Hardware-343434?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=hardware)
+[![Servidores](https://img.shields.io/badge/Servidores-155E63?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=servidores)
+[![Soporte IT](https://img.shields.io/badge/Soporte_IT-343434?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=soporte)
+[![Virtualización](https://img.shields.io/badge/Virtualización-155E63?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=virtualizacion)
+[![Software](https://img.shields.io/badge/Software-343434?style=for-the-badge)](https://jairomotero.github.io/JairoMotero/?tech=software)
 
 ---
 
@@ -70,8 +71,6 @@ Estoy interesado en seguir desarrollándome profesionalmente en la administraci�
 ### Administración de Sistemas Informáticos en Red (ASIR)
 
 **IES La Marisma | 2026 - 2028**
-
-Actualmente cursando el ciclo formativo de grado superior, orientado a:
 
 - Administración de sistemas.
 - Redes informáticas.
@@ -102,8 +101,8 @@ Proyecto final de Sistemas Microinformáticos y Redes basado en el diseño e imp
 - Redes informáticas.
 - Configuración de acceso desde la red interna y desde Internet.
 
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white)
+[![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)](https://jairomotero.github.io/JairoMotero/?tech=proxmox)
+[![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white)](https://jairomotero.github.io/JairoMotero/?tech=nextcloud)
 
 ---
 

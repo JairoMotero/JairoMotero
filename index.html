@@ -1,1 +1,342 @@
 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologías | Jairo Motero García</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="https://github.com/JairoMotero">
+            JM<span>.</span>
+        </a>
+
+        <span class="header-text">IT Infrastructure & Systems</span>
+
+        <a class="back-button" href="https://github.com/JairoMotero">
+            ← Volver a GitHub
+        </a>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <img id="logo" alt="Logotipo de la tecnología">
+            <span id="category" class="category"></span>
+            <h1 id="title"></h1>
+            <p id="subtitle"></p>
+        </section>
+
+        <div class="banner">
+            <img id="photo" alt="Imagen representativa de la tecnología">
+        </div>
+
+        <section class="card">
+            <h2>01 / ¿Qué es?</h2>
+            <p id="description"></p>
+        </section>
+
+        <section class="card">
+            <h2>02 / Características principales</h2>
+            <ul id="features"></ul>
+        </section>
+
+        <section class="card">
+            <h2>03 / Aplicaciones profesionales</h2>
+            <p id="applications"></p>
+        </section>
+
+        <section class="card">
+            <h2>04 / Mi experiencia</h2>
+            <p id="experience"></p>
+        </section>
+
+        <div class="actions">
+            <a id="official" class="button" target="_blank" rel="noopener noreferrer">
+                Más información ↗
+            </a>
+
+            <a class="button secondary" href="https://github.com/JairoMotero">
+                Volver a mi perfil
+            </a>
+        </div>
+
+        <section class="card">
+            <h2>Explorar otras tecnologías</h2>
+            <div id="navigation" class="navigation"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Jairo Motero García</h3>
+        <p>Administración de Sistemas e Infraestructuras IT</p>
+        <p>Portfolio profesional</p>
+    </footer>
+
+<script>
+
+const technologies = {
+
+    windows: {
+        title: "Microsoft Windows",
+        category: "Sistemas operativos",
+        subtitle: "Administración, configuración y mantenimiento de sistemas.",
+        logo: "https://skillicons.dev/icons?i=windows",
+        photo: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&auto=format&fit=crop",
+        description: "Microsoft Windows es una familia de sistemas operativos desarrollada por Microsoft. Permite gestionar los recursos de un equipo informático, ejecutar aplicaciones, administrar dispositivos y establecer conexiones de red.",
+        features: [
+            "Administración de usuarios y permisos.",
+            "Instalación y configuración de aplicaciones.",
+            "Gestión de dispositivos y controladores.",
+            "Configuración de conexiones de red.",
+            "Seguridad y mantenimiento del sistema."
+        ],
+        applications: "Windows se utiliza en equipos personales, oficinas, estaciones de trabajo y entornos empresariales.",
+        experience: "Formación en instalación, configuración, mantenimiento y resolución de incidencias en sistemas Windows durante mis estudios de SMR y ASIR.",
+        official: "https://www.microsoft.com/es-es/windows"
+    },
+
+    linux: {
+        title: "Linux",
+        category: "Sistemas operativos",
+        subtitle: "Software libre, estabilidad y administración de sistemas.",
+        logo: "https://skillicons.dev/icons?i=linux",
+        photo: "https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1200&auto=format&fit=crop",
+        description: "Linux es un núcleo de sistema operativo de código abierto utilizado por numerosas distribuciones. Destaca por su flexibilidad, estabilidad y capacidad de personalización.",
+        features: [
+            "Administración mediante terminal.",
+            "Gestión de usuarios y permisos.",
+            "Instalación de paquetes.",
+            "Configuración de servicios.",
+            "Administración de redes y servidores."
+        ],
+        applications: "Linux se utiliza ampliamente en servidores, centros de datos, servicios cloud, sistemas integrados e infraestructuras empresariales.",
+        experience: "Formación en sistemas operativos Linux, configuración básica y administración de equipos.",
+        official: "https://www.kernel.org/"
+    },
+
+    proxmox: {
+        title: "Proxmox VE",
+        category: "Virtualización e infraestructura",
+        subtitle: "Plataforma de virtualización de código abierto.",
+        logo: "https://cdn.simpleicons.org/proxmox/E57000",
+        photo: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&auto=format&fit=crop",
+        description: "Proxmox Virtual Environment es una plataforma de virtualización que permite administrar máquinas virtuales KVM y contenedores LXC desde una interfaz web.",
+        features: [
+            "Creación de máquinas virtuales.",
+            "Administración de contenedores LXC.",
+            "Gestión centralizada mediante interfaz web.",
+            "Copias de seguridad y restauración.",
+            "Administración de almacenamiento y redes virtuales."
+        ],
+        applications: "Se utiliza en laboratorios informáticos, servidores empresariales, centros de datos e infraestructuras virtualizadas.",
+        experience: "Utilización de Proxmox como plataforma de virtualización para implementar una nube privada con Nextcloud en mi proyecto final de SMR.",
+        official: "https://www.proxmox.com/"
+    },
+
+    nextcloud: {
+        title: "Nextcloud",
+        category: "Almacenamiento e infraestructura Cloud",
+        subtitle: "Almacenamiento privado y gestión de archivos.",
+        logo: "https://cdn.simpleicons.org/nextcloud/0082C9",
+        photo: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop",
+        description: "Nextcloud es una plataforma de código abierto que permite crear servicios de almacenamiento privado, sincronizar archivos y compartir información mediante Internet.",
+        features: [
+            "Almacenamiento privado de archivos.",
+            "Sincronización entre dispositivos.",
+            "Gestión de usuarios.",
+            "Compartición segura de documentos.",
+            "Acceso mediante navegador web."
+        ],
+        applications: "Permite implementar soluciones de almacenamiento y colaboración en empresas, centros educativos y entornos particulares.",
+        experience: "Diseño e implementación de una nube privada con Nextcloud sobre Proxmox, configurando el acceso desde la red interna y desde Internet.",
+        official: "https://nextcloud.com/"
+    },
+
+    redes: {
+        title: "Redes informáticas",
+        category: "Comunicaciones e infraestructura",
+        subtitle: "Conectividad, direccionamiento y comunicación de sistemas.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/network.svg",
+        photo: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200&auto=format&fit=crop",
+        description: "Una red informática es un conjunto de dispositivos interconectados que permite compartir información, recursos y servicios mediante protocolos de comunicación.",
+        features: [
+            "Direccionamiento IPv4.",
+            "Configuración de redes locales.",
+            "Conectividad entre dispositivos.",
+            "Diagnóstico de problemas de red.",
+            "Configuración básica de servicios de red."
+        ],
+        applications: "Las redes permiten conectar equipos, servidores, dispositivos y servicios dentro de infraestructuras domésticas y empresariales.",
+        experience: "Formación en redes locales, direccionamiento IP, configuración de dispositivos y resolución de incidencias de conectividad.",
+        official: "https://www.cisco.com/"
+    },
+
+    hardware: {
+        title: "Hardware",
+        category: "Equipos informáticos",
+        subtitle: "Montaje, diagnóstico y mantenimiento de equipos.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/cpu.svg",
+        photo: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&auto=format&fit=crop",
+        description: "El hardware está formado por los componentes físicos de un sistema informático, como el procesador, la memoria RAM, la placa base y los dispositivos de almacenamiento.",
+        features: [
+            "Montaje y desmontaje de equipos.",
+            "Diagnóstico de averías.",
+            "Sustitución de componentes.",
+            "Mantenimiento preventivo.",
+            "Comprobación de compatibilidad."
+        ],
+        applications: "El conocimiento del hardware es fundamental para el mantenimiento de ordenadores, estaciones de trabajo y servidores.",
+        experience: "Experiencia práctica en montaje, mantenimiento, diagnóstico y reparación de equipos informáticos durante mi formación y prácticas en empresa.",
+        official: "https://www.intel.com/"
+    },
+
+    servidores: {
+        title: "Servidores",
+        category: "Infraestructura IT",
+        subtitle: "Administración de recursos y servicios informáticos.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/server.svg",
+        photo: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&auto=format&fit=crop",
+        description: "Un servidor es un sistema físico o virtual que proporciona recursos, aplicaciones o servicios a otros dispositivos conectados a una red.",
+        features: [
+            "Configuración básica de servidores.",
+            "Administración de servicios.",
+            "Gestión de usuarios y recursos.",
+            "Almacenamiento de información.",
+            "Mantenimiento de infraestructura."
+        ],
+        applications: "Los servidores proporcionan servicios web, almacenamiento, autenticación, aplicaciones y otros recursos compartidos.",
+        experience: "Formación en configuración básica de servidores y despliegue de servicios virtualizados.",
+        official: "https://learn.microsoft.com/es-es/windows-server/"
+    },
+
+    soporte: {
+        title: "Soporte IT",
+        category: "Servicios tecnológicos",
+        subtitle: "Diagnóstico y resolución de incidencias informáticas.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/headset.svg",
+        photo: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop",
+        description: "El soporte IT comprende las actividades destinadas a garantizar el correcto funcionamiento de los sistemas informáticos y ayudar a los usuarios a resolver problemas tecnológicos.",
+        features: [
+            "Diagnóstico de problemas técnicos.",
+            "Atención y asistencia a usuarios.",
+            "Resolución de incidencias.",
+            "Instalación de hardware y software.",
+            "Mantenimiento de equipos."
+        ],
+        applications: "El soporte informático es esencial para garantizar la continuidad operativa de empresas y organizaciones.",
+        experience: "Prácticas profesionales en Infosur, realizando tareas de soporte informático, mantenimiento de sistemas y resolución de incidencias.",
+        official: "https://learn.microsoft.com/es-es/"
+    },
+
+    virtualizacion: {
+        title: "Virtualización",
+        category: "Infraestructura y sistemas",
+        subtitle: "Optimización de recursos mediante entornos virtuales.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/layers.svg",
+        photo: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&auto=format&fit=crop",
+        description: "La virtualización es una tecnología que permite ejecutar diferentes sistemas operativos o entornos independientes utilizando los recursos de un mismo equipo físico.",
+        features: [
+            "Creación de máquinas virtuales.",
+            "Aislamiento de sistemas.",
+            "Optimización de recursos.",
+            "Entornos de pruebas.",
+            "Consolidación de servidores."
+        ],
+        applications: "Se emplea en centros de datos, infraestructuras cloud, laboratorios informáticos y servicios empresariales.",
+        experience: "Experiencia formativa con Proxmox y creación de infraestructuras virtualizadas para servicios de almacenamiento privado.",
+        official: "https://www.proxmox.com/"
+    },
+
+    software: {
+        title: "Software",
+        category: "Aplicaciones y sistemas",
+        subtitle: "Instalación, configuración y mantenimiento de aplicaciones.",
+        logo: "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code-xml.svg",
+        photo: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&auto=format&fit=crop",
+        description: "El software es el conjunto de programas, instrucciones y datos que permite a un equipo informático ejecutar tareas y proporcionar funcionalidades a los usuarios.",
+        features: [
+            "Instalación de aplicaciones.",
+            "Configuración de programas.",
+            "Actualización de software.",
+            "Resolución de errores.",
+            "Mantenimiento de sistemas."
+        ],
+        applications: "El software permite desarrollar actividades profesionales, gestionar información y utilizar servicios tecnológicos.",
+        experience: "Formación y experiencia práctica en instalación, configuración y diagnóstico de problemas de software.",
+        official: "https://learn.microsoft.com/es-es/"
+    }
+
+};
+
+const params = new URLSearchParams(window.location.search);
+const selected = params.get("tech");
+
+const current = Object.prototype.hasOwnProperty.call(technologies, selected)
+    ? selected
+    : "windows";
+
+const tech = technologies[current];
+
+document.title = tech.title + " | Jairo Motero García";
+
+document.getElementById("title").textContent = tech.title;
+document.getElementById("category").textContent = tech.category;
+document.getElementById("subtitle").textContent = tech.subtitle;
+document.getElementById("description").textContent = tech.description;
+document.getElementById("applications").textContent = tech.applications;
+document.getElementById("experience").textContent = tech.experience;
+
+const logo = document.getElementById("logo");
+logo.src = tech.logo;
+logo.alt = "Icono de " + tech.title;
+
+if (tech.logo.includes("lucide-static")) {
+    logo.classList.add("generic-icon");
+}
+
+const photo = document.getElementById("photo");
+photo.src = tech.photo;
+
+photo.onerror = function() {
+    this.parentElement.classList.add("photo-fallback");
+    this.style.display = "none";
+};
+
+document.getElementById("official").href = tech.official;
+
+const features = document.getElementById("features");
+
+tech.features.forEach(function(feature) {
+    const li = document.createElement("li");
+    li.textContent = feature;
+    features.appendChild(li);
+});
+
+const navigation = document.getElementById("navigation");
+
+Object.keys(technologies).forEach(function(key) {
+
+    const link = document.createElement("a");
+
+    link.href = "?tech=" + key;
+    link.textContent = technologies[key].title;
+
+    if (key === current) {
+        link.classList.add("active");
+    }
+
+    navigation.appendChild(link);
+
+});
+
+</script>
+
+</body>
+</html>
